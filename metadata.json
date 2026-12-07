@@ -1,0 +1,6 @@
+{
+  "name": "Toothscape & Aesthetic Clinic",
+  "description": "Toothscape & Aesthetic Clinic in Mirpur Khas, Sindh, Pakistan — dental care, orthodontics, implants, aesthetic dentistry, Google Maps location, and appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
